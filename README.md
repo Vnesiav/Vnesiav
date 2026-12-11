@@ -7,8 +7,6 @@ Informatics graduate focused on practical software, from enterprise web applicat
 ## About Me
 
 - Informatics graduate from Universitas Multimedia Nusantara.
-- Completed a one-year internship at PT Dana Kini Indonesia, maintaining enterprise web applications and contributing to system modernization across 50+ modules.
-- IT Developer Intern at PT Pabrik Cat dan Tinta Pacific, enhancing existing WMS functionality and contributing to the new WMS FG and Setting Quota modules.
 - Interested in software development, practical applications, and AI-driven solutions.
 
 ## Tech Stack
