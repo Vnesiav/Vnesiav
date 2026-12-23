@@ -1,7 +1,5 @@
 # Vianca Vanesia Barhan
 
-**IT Developer Intern**
-
 Informatics graduate focused on practical software, from enterprise web applications to warehouse systems, with an interest in AI-driven solutions.
 
 ## About Me
